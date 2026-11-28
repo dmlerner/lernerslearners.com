@@ -5,8 +5,8 @@ description: Sliding-scale pricing, and one free one-on-one slot for families wh
 # Pricing
 
 ## Sliding scale
-I don't post a single price, because families aren't in a single situation. Every class and
-lesson is on a sliding scale: [tell me](/contact/) what you can comfortably pay, and we'll
+I don't post a single price, because families aren't in a single situation. Every lesson is
+on a sliding scale: [tell me](/contact/) what you can comfortably pay, and we'll
 settle on a rate. I don't ask for pay stubs or tax forms. I take your word for it.
 
 Families who can pay more keep the lower end of the scale possible for everyone else.
