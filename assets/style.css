@@ -11,7 +11,8 @@ body { margin: 0 auto; max-width: 40rem; padding: 1.25rem 1.25rem 2rem;
 a { color: var(--link); }
 header { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between;
          gap: .25rem 1.25rem; padding-bottom: .75rem; border-bottom: 1px solid var(--rule); }
-header .name { font-weight: 700; font-size: 1.15rem; color: var(--fg); text-decoration: none; }
+header .name { font-weight: 700; font-size: 1.15rem; margin: 0; }
+header .name a { color: var(--fg); text-decoration: none; }
 nav { display: flex; flex-wrap: wrap; gap: .25rem 1rem; }
 nav a { text-decoration: none; }
 nav a[aria-current] { color: var(--fg); text-decoration: underline; text-underline-offset: .25em; }

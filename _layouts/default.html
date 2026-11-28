@@ -9,7 +9,7 @@
 </head>
 <body>
 <header>
-  <a class="name" href="/">{{ site.title }}</a>
+  <h1 class="name"><a href="/">{{ site.title }}</a></h1>
   <nav>
     {% for item in site.nav %}<a href="{{ item.url }}"{% if page.url == item.url %} aria-current="page"{% endif %}>{{ item.title }}</a>
     {% endfor %}
