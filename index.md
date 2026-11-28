@@ -1,5 +1,5 @@
 ---
-title: Lerner's Learners
+title: Lerner’s Learners
 ---
 # Lerner's Learners
 
