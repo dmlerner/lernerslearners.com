@@ -1,7 +1,7 @@
 ---
 title: Lerner’s Learners
 ---
-# Lerner's Learners
+# Lerner’s Learners
 
 <p class="lead">Math, physics and AI for kids who ask &ldquo;but why?&rdquo;<br>
 Small groups and one-on-one, in San Diego and online.</p>
@@ -15,5 +15,7 @@ ahead in one subject and right on schedule in another.
   simulation.
 - **Taught by me**, David Lerner: MIT physics, six years of full-time tutoring, and many more
   as a software engineer.
+- **Priced to fit**: a [sliding scale](/pricing/), and one free one-on-one slot for a family
+  who needs it.
 
-[See the classes](/classes/) · [About me](/about/) · [Get in touch](/contact/)
+[See the classes](/classes/) · [Pricing](/pricing/) · [About me](/about/) · [Get in touch](/contact/)

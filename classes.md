@@ -13,12 +13,14 @@ readiness rather than age. Topics follow the group's interests:
 - programming and AI: build games, simulations and small models, and learn how they work
 
 ## One-on-one tutoring
-A few weekly slots for any math, physics or computer science course, from middle school
-through university, and for test prep.
+Four weekly slots for any math, physics or computer science course, from middle school
+through university, and for test prep. One of the four is free for a family who needs it;
+see [Pricing](/pricing/).
 
 ## Competition coaching
 Seasonal coaching for math contests (AMC, AIME), programming (USACO) and physics (F=ma,
 USAPhO).
 
 ## Schedule and prices
-Groups form as families sign up. [Get in touch](/contact/) and tell me about your student.
+Groups form as families sign up, so times are set with the families in each group. Prices
+are on a [sliding scale](/pricing/). [Get in touch](/contact/) and tell me about your student.

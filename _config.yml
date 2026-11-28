@@ -12,5 +12,6 @@ defaults:
 nav:
   - {title: Home, url: /}
   - {title: Classes, url: /classes/}
+  - {title: Pricing, url: /pricing/}
   - {title: About, url: /about/}
   - {title: Contact, url: /contact/}
