@@ -1,0 +1,16 @@
+title: Lerner's Learners
+description: Math, physics and AI for kids who ask "but why?" Small groups and one-on-one, in San Diego and online.
+email: hello@lernerslearners.com
+phone: (555) 555-0123
+phone_tel: "+15555550123"
+permalink: pretty
+markdown: kramdown
+exclude: [README.md]
+defaults:
+  - scope: {path: ""}
+    values: {layout: default}
+nav:
+  - {title: Home, url: /}
+  - {title: Classes, url: /classes/}
+  - {title: About, url: /about/}
+  - {title: Contact, url: /contact/}
